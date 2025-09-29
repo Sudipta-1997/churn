@@ -4,7 +4,7 @@ import pandas as pd
 
 # Load the scaler and the model
 scaler = pickle.load(open('scaler.pkl', 'rb'))
-model = joblib.load('random_forest_model_compressed.joblib')
+model = pkl.load('random_forest_model_compressed.pkl')
 
 def predict_churn(data):
     """
